@@ -1,0 +1,22 @@
+# Model weights (too large for GitHub)
+*.pt
+*.pth
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Dataset images (large, not needed in repo)
+dataset/
+classifier_dataset/
+
+# YOLO training runs output
+runs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
